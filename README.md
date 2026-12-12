@@ -1,95 +1,44 @@
 # House Price Prediction — Linear Regression
 
-A complete Linear Regression project for predicting house prices based on
-features such as size, bedrooms, bathrooms, location, and year built.
-
-## Project Structure
-
-```
-house_price_prediction/
-├── data/
-│   └── house_data.csv          # Sample house price data (multiple locations)
-├── models/
-│   ├── house_price_model.pkl   # Trained Linear Regression model
-│   ├── metrics.json            # Evaluation metrics (MAE, MSE, RMSE, R²)
-│   └── feature_info.json       # Feature metadata
-├── app/
-│   └── app.py                  # Gradio web interface
-├── train_model.py              # Training script (preprocess, train, evaluate)
-├── tests/
-│   └── test_model.py           # Unit tests
-├── notebooks/                  # Jupyter notebooks (optional)
-├── requirements.txt            # Python dependencies
-├── README.md                   # This file
-└── .gitignore                  # Git ignore rules
-```
+An interactive house-price estimation demo built with a Linear Regression model.
 
 ## Features
 
-- **Data**: Sample dataset covering 20 houses across 4 locations
-  (Downtown, Suburb, Urban, Rural)
-- **Preprocessing**: Standard scaling for numeric features, one-hot encoding
-  for categorical location
-- **Model**: Scikit-learn Linear Regression wrapped in a pipeline
-- **Evaluation**: MAE, MSE, RMSE, R² metrics
-- **Prediction**: Gradio web interface for interactive price prediction
-- **Tests**: Unit tests verifying data loading, model training, and prediction
+- Predicts an estimated price from floor area, bedrooms, bathrooms, location and construction year.
+- Responsive interface for desktop and mobile.
+- The browser fits the regression model from the included sample dataset and calculates predictions locally.
+- No backend, external API, API key, or sign-in is required for predictions.
 
-## Quick Start
+## Project structure
 
-### 1. Install dependencies
+- `index.html` — browser-based prediction app.
+- `data/house_data.csv` — sample dataset with 20 records across four locations.
+- `train_model.py` — Python/scikit-learn training and evaluation workflow.
+- `models/metrics.json` — reference training metrics from the Python workflow.
+- `models/feature_info.json` — feature definitions.
+- `tests/test_model.py` — model tests.
+- `requirements.txt` — dependencies for the optional Python training workflow.
+
+## Run locally
+
+Open `index.html` in a modern browser to use the interactive predictor.
+
+To retrain the Python model, install the dependencies and run:
 
 ```bash
 pip install -r requirements.txt
-```
-
-### 2. Train the model
-
-```bash
 python train_model.py
-```
-
-This loads the data, preprocesses it, trains a Linear Regression model,
-evaluates it (MAE, MSE, RMSE, R²), and saves the model to `models/`.
-
-### 3. Run the Gradio app
-
-```bash
-python app/app.py
-```
-
-Open the URL shown in the terminal (typically http://127.0.0.1:7860) to
-use the interactive price prediction interface.
-
-### 4. Run tests
-
-```bash
 python -m pytest tests/
 ```
 
-## Model Metrics
+## Dataset and limitations
 
-After training, view `models/metrics.json` for evaluation results:
+The included dataset is a small educational sample, not a representative housing-market dataset. Predictions and displayed training metrics are illustrative and must not be used as real property valuations, lending decisions, or investment decisions.
 
-| Metric | Description |
-|--------|-------------|
-| MAE    | Mean Absolute Error |
-| MSE    | Mean Squared Error |
-| RMSE   | Root Mean Squared Error |
-| R²     | Coefficient of Determination |
+## Live demo
 
-## Sample Data
-
-The dataset includes 20 houses across four locations:
-
-| Location  | Sample Size | Price Range |
-|-----------|-------------|-------------|
-| Downtown  | 5           | $350K - $580K |
-| Suburb    | 5           | $240K - $340K |
-| Urban     | 5           | $310K - $450K |
-| Rural     | 5           | $140K - $180K |
-
+[Open House Price Prediction](https://huggingface.co/spaces/thrilokkotapati/house-price-prediction-static)
 
 ## License
 
-MIT License
+MIT
