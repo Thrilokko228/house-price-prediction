@@ -89,12 +89,6 @@ The dataset includes 20 houses across four locations:
 | Urban     | 5           | $310K - $450K |
 | Rural     | 5           | $140K - $180K |
 
-## Deployment to Hugging Face Spaces
-
-1. Create a new public Space on Hugging Face (SDK: Gradio)
-2. Upload all files from this repository
-3. Ensure `requirements.txt` includes `gradio`
-4. The app will build and deploy automatically
 
 ## License
 
