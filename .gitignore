@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+lib/
+lib64/
+svar/
+svar-parts/
+.installed.cfg
+*.egg
+*.egg-info
+*.dist-info
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Model artifacts (large binary files - regenerate via train_model.py)
+*.pkl
+*.joblib
+*.h5
+*.onnx
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints
+
+# Environment
+.env
+.venv

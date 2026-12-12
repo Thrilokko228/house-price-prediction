@@ -1,0 +1,18 @@
+{
+  "numeric_features": [
+    "size_sqft",
+    "bedrooms",
+    "bathrooms",
+    "year_built"
+  ],
+  "categorical_features": [
+    "location"
+  ],
+  "all_features": [
+    "size_sqft",
+    "bedrooms",
+    "bathrooms",
+    "location",
+    "year_built"
+  ]
+}
