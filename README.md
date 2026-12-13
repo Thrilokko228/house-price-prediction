@@ -1,44 +1,28 @@
 # House Price Prediction — Linear Regression
 
-An interactive house-price estimation demo built with a Linear Regression model.
+A responsive, browser-based house price prediction demo using a linear regression model trained in the browser from the included educational sample data.
 
 ## Features
-
-- Predicts an estimated price from floor area, bedrooms, bathrooms, location and construction year.
-- Responsive interface for desktop and mobile.
-- The browser fits the regression model from the included sample dataset and calculates predictions locally.
-- No backend, external API, API key, or sign-in is required for predictions.
-
-## Project structure
-
-- `index.html` — browser-based prediction app.
-- `data/house_data.csv` — sample dataset with 20 records across four locations.
-- `train_model.py` — Python/scikit-learn training and evaluation workflow.
-- `models/metrics.json` — reference training metrics from the Python workflow.
-- `models/feature_info.json` — feature definitions.
-- `tests/test_model.py` — model tests.
-- `requirements.txt` — dependencies for the optional Python training workflow.
+- Inputs: floor area, bedrooms, bathrooms, location and year built.
+- Fits a multiple linear regression model locally using the sample dataset.
+- Displays MAE, RMSE and R² from the in-sample training fit.
+- No backend, API key, or sign-in needed for predictions.
 
 ## Run locally
+Open `index.html` in a modern browser.
 
-Open `index.html` in a modern browser to use the interactive predictor.
-
-To retrain the Python model, install the dependencies and run:
-
+Optional Python training workflow:
 ```bash
 pip install -r requirements.txt
 python train_model.py
 python -m pytest tests/
-```
+``
 
-## Dataset and limitations
-
-The included dataset is a small educational sample, not a representative housing-market dataset. Predictions and displayed training metrics are illustrative and must not be used as real property valuations, lending decisions, or investment decisions.
+## Dataset limitation
+The included 20-row dataset is a small synthetic/educational example, not a representative market dataset. Its metrics are in-sample and should not be interpreted as evidence of real-world accuracy. Replace it with a properly licensed, representative dataset and use a held-out test set before any real valuation use.
 
 ## Live demo
-
-[Open House Price Prediction](https://huggingface.co/spaces/thrilokkotapati/house-price-prediction-static)
+[Open House Price Predictor](https://huggingface.co/spaces/thrilokkotapati/house-price-predictor)
 
 ## License
-
 MIT
